@@ -3,12 +3,12 @@
 
 |                         |                    |
 | -----------------------:| ------------------ |
-|   Turn-in directory :   |  ex00              |
-|   Files to turn in :    |  *.py              |
-|   Authorized modules :  |                    |
-|   Forbidden modules :   |                    |
-|   Forbidden functions : |  None              |
-|   Remarks :             |  n/a               |
+|   Turn-in directory:    |  ex00              |
+|   Files to turn in:     |  *.py              |
+|   Authorized modules:   |                    |
+|   Forbidden modules:    |                    |
+|   Forbidden functions:  |                    |
+|   Remarks:              |  n/a               |
 
 **Objective(s):**
 Description of the objective(s) of the exercise.
