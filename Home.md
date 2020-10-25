@@ -9,6 +9,7 @@ This project is a { ... } bootcamp created by 42 AI.
 { A brief description goes here. }
 
 { The following is optional and depends on the bootcamp requirements. }
+
 As notions seen during this bootcamp can be complex, we **very strongly** advise students to have previously done the following bootcamps :
 
 * [Python](https://github.com/42-AI/bootcamp_python)
