@@ -1,6 +1,5 @@
 <pre><code>
-
-# Bootcamp Python
+# Bootcamp { name }
 
 # Day01 - Theme
 
